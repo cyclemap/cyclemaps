@@ -19,22 +19,37 @@ export class MouseListeners {
 	
 	private static readonly LAYER_IDS = ['bicycle', 'bicycle_parking', 'bicycle_rental', 'bicycle_repair_station', 'compressed_air', 'drinking_water', 'ford', 'mtb_trail_feature', 'toilets'];
 	private static readonly SUBCLASS_DETAILS: {[layerId: string]: ClassDetails} = {
-		'aframe': {prefix: 'This is an'},
+
 		'bicycle': {},
 		'bicycle-parking': {prefix: 'This is'},
 		'bicycle-rental': {prefix: 'This is', hasImage: true},
 		'bicycle-repair-station': {hasImage: true},
-		'bridge': {hasImage: true},
-		'compressed-air': {},
+		'compressed-air': {prefix: 'This is'},
 		'drinking-water': {prefix: 'This is', hasImage: true},
-		'drop': {hasImage: true},
 		'ford': {},
+		'toilets': {prefix: 'These are'},
+
+		// mtb:feature
+
+		'aframe': {prefix: 'This is an'},
+		'berm': {},
+		'bridge': {hasImage: true},
+		'climb': {},
+		'descent': {},
+		'drop': {hasImage: true},
 		'gap-jump': {hasImage: true},
 		'jump': {hasImage: true},
+		'launchpad': {},
+		'rock_garden': {},
+		'roller': {},
+		'shark_fin': {},
 		'skinny': {hasImage: true},
+		'stepdown': {},
+		'stepup': {},
+		'tabletop': {},
 		'teeter': {hasImage: true},
-		'toilets': {prefix: 'These are'},
 		'wall-ride': {hasImage: true},
+		'whale_tail': {},
 	};
 	private static readonly HIGH_ZOOM = 12;
 
