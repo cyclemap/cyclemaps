@@ -51,7 +51,6 @@ export class MainControl implements IControl {
 			style,
 			center: new LngLat(longitude, latitude),
 			zoom: zoom,
-			minZoom: 2,
 			hash: true,
 			canvasContextAttributes: {
 				failIfMajorPerformanceCaveat: true,
